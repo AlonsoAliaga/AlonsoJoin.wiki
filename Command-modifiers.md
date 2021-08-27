@@ -48,6 +48,18 @@ Not recommended to use slash, use [PLAYER] instead.
 ### [SOUND_WORLD_BROADCAST]
 - Send sound to all players in player's world. Format: `[SOUND]THE_SOUND,volume,pitch`\
 **Example:** `[SOUND]LEVEL_UP,1,1`
+### [TITLE]
+- Send title/subtitle to the player. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`\
+### [TITLE_BROADCAST]
+- Send title/subtitle to all online players. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`\
+### [TITLE_WORLD_BROADCAST]
+- Send title/subtitle to all players in player world. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`\
+### [ACTION_BAR]
+- Send action bar directly to the player. (If available, for 1.8.x requires ProtocolLib)
+### [ACTION_BAR_BROADCAST]
+- Broadcast action bar for all online players. (If available, for 1.8.x requires ProtocolLib)
+### [ACTION_BAR_WORLD_BROADCAST]
+- Broadcast action bar for all players in player world. (If available, for 1.8.x requires ProtocolLib)
 
 # Connection modifiers 💎
 These modifiers goes AT THEE BEGINNING of the command line.\
