@@ -49,22 +49,31 @@ Not recommended to use slash, use [PLAYER] instead.
 - Send sound to all players in player's world. Format: `[SOUND]THE_SOUND,volume,pitch`\
 **Example:** `[SOUND]LEVEL_UP,1,1`
 ### [TITLE]
-- Send title/subtitle to the player. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`\
+- Send title/subtitle to the player. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`
 ### [TITLE_BROADCAST]
-- Send title/subtitle to all online players. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`\
+- Send title/subtitle to all online players. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`
 ### [TITLE_WORLD_BROADCAST]
-- Send title/subtitle to all players in player world. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`\
+- Send title/subtitle to all players in player world. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`
 ### [ACTION_BAR]
 - Send action bar directly to the player. (If available, for 1.8.x requires ProtocolLib)
 ### [ACTION_BAR_BROADCAST]
 - Broadcast action bar for all online players. (If available, for 1.8.x requires ProtocolLib)
 ### [ACTION_BAR_WORLD_BROADCAST]
 - Broadcast action bar for all players in player world. (If available, for 1.8.x requires ProtocolLib)
+### [FIREWORK]
+- Creates a firework with defined parameters. Format: `TYPE:COLOR:FADE_COLOR:flicker:trail|TYPE,COLOR:FADE_COLOR:flicker:trail|etcetc`\
+**Example:** `"[FIREWORK]CREEPER:RED:DARK_RED:true:true|STAR:YELLOW:GOLD:true:true"`\
+⚠️ Check available types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html).
+### [JSON]
+- Send json directly to the player. (Requires ProtocolLib)
+### [JSON_BROADCAST]
+- Broadcast json for all online players. (Requires ProtocolLib)
+### [JSON_WORLD_BROADCAST]
+- Broadcast json for all players in player world. (Requires ProtocolLib)
 ### [BOOK]
-- Opens the specified book for the player. (1.8 - 1.13 requires ProtocolLib, 1.14+ no) NBTAPI IS MANDATORY.\
-Create books [here](), generate the book command and [paste here](https://links.alonsoaliaga.com/AlonsoJoin/book-parser) ONLY the content inside { and }\
-**Example:** `"[BOOK]{pages:['{\"text\":\"Book example!\",\"bold\":true,\"color\":\"dark_red\"}'],title:\"Book!\",author:\"http://alonsoaliaga.com/discord\"}"`\
-:warning: Remember to use `"` and not `'`.
+- Opens the specified book for the player. (1.8 - 1.13 requires ProtocolLib, 1.14+ no) **NBTAPI IS MANDATORY/REQUIRED!**\
+Create your custom books [in this site](https://alonsoaliaga.com/create-books), generate the book command and paste the command (FOR YOUR SERVER VERSION) inside a .txt file in /books/ folder. You must use the name of the file in the modifier.\
+**Example:** `"[BOOK]defaultbook"` (by default)
 
 # Connection modifiers 💎
 These modifiers goes AT THEE BEGINNING of the command line.\
