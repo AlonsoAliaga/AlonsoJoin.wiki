@@ -60,6 +60,11 @@ Not recommended to use slash, use [PLAYER] instead.
 - Broadcast action bar for all online players. (If available, for 1.8.x requires ProtocolLib)
 ### [ACTION_BAR_WORLD_BROADCAST]
 - Broadcast action bar for all players in player world. (If available, for 1.8.x requires ProtocolLib)
+### [BOOK]
+- Opens the specified book for the player. (1.8 - 1.13 requires ProtocolLib, 1.14+ no) NBTAPI IS MANDATORY.\
+Create books [here](), generate the book command and [paste here](https://links.alonsoaliaga.com/AlonsoJoin/book-parser) ONLY the content inside { and }\
+**Example:** `"[BOOK]{pages:['{\"text\":\"Book example!\",\"bold\":true,\"color\":\"dark_red\"}'],title:\"Book!\",author:\"http://alonsoaliaga.com/discord\"}"`\
+:warning: Remember to use `"` and not `'`.
 
 # Connection modifiers 💎
 These modifiers goes AT THEE BEGINNING of the command line.\
