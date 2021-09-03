@@ -68,19 +68,19 @@ Power can be from 1 to 100 (not recommended), delay can be from 1 to 100 (time i
 ⚠️ Check available types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html).
 ### [JSON]
 - Send json directly to the player. (Requires ProtocolLib)\
-Create your messages [in this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
+Create your messages [on this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
 ⚠️ Make sure you use `'single quotation marks'` instead of `"quotation marks"`, otherwise you'll get errors.
 ### [JSON_BROADCAST]
 - Broadcast json for all online players. (Requires ProtocolLib)\
-Create your messages [in this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
+Create your messages [on this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
 ⚠️ Make sure you use `'single quotation marks'` instead of `"quotation marks"`, otherwise you'll get errors.
 ### [JSON_WORLD_BROADCAST]
 - Broadcast json for all players in player world. (Requires ProtocolLib)\
-Create your messages [in this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
+Create your messages [on this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
 ⚠️ Make sure you use `'single quotation marks'` instead of `"quotation marks"`, otherwise you'll get errors.
 ### [BOOK]
 - Opens the specified book for the player. (1.8 - 1.13 requires ProtocolLib, 1.14+ no) **NBTAPI IS MANDATORY/REQUIRED!**\
-Create your custom books [in this site](https://alonsoaliaga.com/create-books), generate the book command and paste the command (FOR YOUR SERVER VERSION) inside a .txt file in /books/ folder. You must use the name of the file in the modifier.\
+Create your custom books [on this site](https://alonsoaliaga.com/create-books), generate the book command and paste the command (FOR YOUR SERVER VERSION) inside a .txt file in /books/ folder. You must use the name of the file in the modifier.\
 **Example:** `"[BOOK]defaultbook"` (by default)
 
 # Connection modifiers 💎
