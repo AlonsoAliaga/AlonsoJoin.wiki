@@ -62,8 +62,9 @@ Not recommended to use slash, use [PLAYER] instead.
 - Broadcast action bar for all players in player world. (If available, for 1.8.x requires ProtocolLib)
 ### [FIREWORK]
 - Creates a firework with defined parameters.\
-Format: `TYPE:COLOR:FADE_COLOR:flicker:trail|TYPE,COLOR:FADE_COLOR:flicker:trail|etcetc`\
-**Example:** `"[FIREWORK]CREEPER:RED:DARK_RED:true:true|STAR:YELLOW:GOLD:true:true"`\
+Format: `TYPE:COLOR:FADE_COLOR:flicker:trail|TYPE,COLOR:FADE_COLOR:flicker:trail|etc|etc|power=1|delay=5`\
+**Example:** `"[FIREWORK]CREEPER:RED:DARK_RED:true:true|STAR:YELLOW:GOLD:true:true|power=1|delay=5"`\
+Power can be from 1 to 100 (not recommended), delay can be from 1 to 100 (time in ticks). Default 5.\
 ⚠️ Check available types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html).
 ### [JSON]
 - Send json directly to the player. (Requires ProtocolLib)
