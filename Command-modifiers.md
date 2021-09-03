@@ -79,7 +79,7 @@ Create your messages [on this site](https://alonsoaliaga.com/json-generator) and
 Create your messages [on this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
 ⚠️ Make sure you use `'single quotation marks'` instead of `"quotation marks"`, otherwise you'll get errors.
 ### [BOOK]
-- Opens the specified book for the player. (1.8 - 1.13 requires ProtocolLib, 1.14+ no) **NBTAPI IS MANDATORY/REQUIRED!**\
+- Opens the specified book for the player. (1.8 - 1.13 requires ProtocolLib, 1.14+ no) **[NBTAPI](https://alonsoaliaga.com/NBTAPI) IS MANDATORY/REQUIRED!**\
 Create your custom books [on this site](https://alonsoaliaga.com/create-books), generate the book command and paste the command (FOR YOUR SERVER VERSION) inside a .txt file in /books/ folder. You must use the name of the file in the modifier.\
 **Example:** `"[BOOK]defaultbook"` (by default)
 
