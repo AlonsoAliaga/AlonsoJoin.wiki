@@ -39,49 +39,98 @@ Not recommended to use slash, use [PLAYER] instead.
 - Broadcast message for all online players.
 ### [MESSAGE_WORLD_BROADCAST]
 - Broadcast message for all players in player world.
+
 ### [SOUND]
 - Send sound to the player. Format: `[SOUND]THE_SOUND,volume,pitch`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
 **Example:** `[SOUND]LEVEL_UP,1,1`
 ### [SOUND_BROADCAST]
-- Send sound to all online players. Format: `[SOUND]THE_SOUND,volume,pitch`\
-**Example:** `[SOUND]LEVEL_UP,1,1`
+- Send sound to all online players. Format: `[SOUND_BROADCAST]THE_SOUND,volume,pitch`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
+**Example:** `[SOUND_BROADCAST]LEVEL_UP,1,1`
 ### [SOUND_WORLD_BROADCAST]
-- Send sound to all players in player's world. Format: `[SOUND]THE_SOUND,volume,pitch`\
-**Example:** `[SOUND]LEVEL_UP,1,1`
+- Send sound to all players in player's world. Format: `[SOUND_WORLD_BROADCAST]THE_SOUND,volume,pitch`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
+**Example:** `[SOUND_WORLD_BROADCAST]LEVEL_UP,1,1`
+### [CUSTOM_SOUND]
+- Send custom sound to the player. Format: `[CUSTOM_SOUND]THE_SOUND,volume,pitch,CATEGORY`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds). Category is optional and depends on your sound.\
+**Example:** `[CUSTOM_SOUND]custom.sound.name,1,1,MASTER`
+### [CUSTOM_SOUND_BROADCAST]
+- Send custom sound to all online players. Format: `[CUSTOM_SOUND_BROADCAST]THE_SOUND,volume,pitch,CATEGORY`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds). Category is optional and depends on your sound.\
+**Example:** `[CUSTOM_SOUND_BROADCAST]custom.sound.name,1,1,MASTER`
+### [CUSTOM_SOUND_WORLD_BROADCAST]
+- Send custom sound to all players in player's world. Format: `[CUSTOM_SOUND_WORLD_BROADCAST]THE_SOUND,volume,pitch,CATEGORY`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds). Category is optional and depends on your sound.\
+**Example:** `[CUSTOM_SOUND_WORLD_BROADCAST]custom.sound.name,1,1,MASTER`
 ### [TITLE]
-- Send title/subtitle to the player. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`
+- Send a title/subtitle to the player. Format: `[TITLE]title<SEPARATOR>subtitle`\
+**Example:** `[TITLE]&cThis is the title!<SEPARATOR><SEPARATOR>&6This is the subtitle!`
 ### [TITLE_BROADCAST]
-- Send title/subtitle to all online players. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`
+- Send a title/subtitle to all players. Format: `[TITLE_BROADCAST]title<SEPARATOR>subtitle`\
+**Example:** `[TITLE_BROADCAST]&cThis is the title!<SEPARATOR>&6This is the subtitle!`
 ### [TITLE_WORLD_BROADCAST]
-- Send title/subtitle to all players in player world. Format: `[TITLE]TITLE<SEPARATOR>SUBTITLE`
+- Send a title/subtitle to all players in player's world. Format: `[TITLE_WORLD_BROADCAST]title<SEPARATOR>subtitle`\
+**Example:** `[TITLE_WORLD_BROADCAST]&cThis is the title!<SEPARATOR>&6This is the subtitle!`
 ### [ACTION_BAR]
-- Send action bar directly to the player. (If available, for 1.8.x requires ProtocolLib)
+- Send a message in action bar to the player. Format: `[ACTION_BAR]message`\
+**Example:** `[ACTION_BAR]&aThis is an action bar message!`
 ### [ACTION_BAR_BROADCAST]
-- Broadcast action bar for all online players. (If available, for 1.8.x requires ProtocolLib)
+- Send a message in action bar to all players. Format: `[ACTION_BAR_BROADCAST]message`\
+**Example:** `[ACTION_BAR_BROADCAST]&aThis is an action bar message!`
 ### [ACTION_BAR_WORLD_BROADCAST]
-- Broadcast action bar for all players in player world. (If available, for 1.8.x requires ProtocolLib)
+- Send a message in action bar to all players in player's world. Format: `[ACTION_BAR_WORLD_BROADCAST]message`\
+**Example:** `[ACTION_BAR_WORLD_BROADCAST]&aThis is an action bar message!`
 ### [FIREWORK]
-- Creates a firework with defined parameters.\
-Format: `TYPE:COLOR:FADE_COLOR:flicker:trail|TYPE,COLOR:FADE_COLOR:flicker:trail|etc|etc|power=1|delay=5`\
-**Example:** `"[FIREWORK]CREEPER:RED:DARK_RED:true:true|STAR:YELLOW:GOLD:true:true|power=1|delay=5"`\
-Power can be from 1 to 100 (not recommended), delay can be from 1 to 100 (time in ticks). Default 5.\
-⚠️ Check available types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html).
+- Spawns a firework with custom effects. Format: `[FIREWORK]TYPE:COLOR:FADE_COLOR:flicker?:trail?`\
+You can add many effects adding `|` and repeating the format. To modify power and delay\
+you can add `power=AMOUNT` and `delay=AMOUNT`\
+Effect types can be grabbed from [this site](https://alonsoaliaga.com/fireworkeffects). Some may be different in other versions.\
+**Example:** `[FIREWORK]CREEPER:GREEN:RED:true:true|STAR:YELLOW:RED:true:true|power=1|delay=5`
 ### [JSON]
-- Send json directly to the player. (Requires ProtocolLib)\
-Create your messages [on this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
-⚠️ Make sure you use `'single quotation marks'` instead of `"quotation marks"`, otherwise you'll get errors.
+- Send json message to the player. Format: `[JSON]theJSONmessage`\
+You can create the json message using [this generator](https://minecraft.tools/en/json_text.php?json=<font%20color%3D"%23ffaa00"><strong>MAKE%20YOUR%20JSON%20MESSAGE%20HERE!<%2Fstrong><%2Ffont><br%20%2F><span%20style%3D"color%3A%23FFFF55"><strong>BY%20ALONSOALIAGA<%2Fstrong><%2Fspan>).\
+**Example:** `[JSON]{"text":"Made by AlonsoAliaga!","bold":true,"color":"dark_purple"}`
 ### [JSON_BROADCAST]
-- Broadcast json for all online players. (Requires ProtocolLib)\
-Create your messages [on this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
-⚠️ Make sure you use `'single quotation marks'` instead of `"quotation marks"`, otherwise you'll get errors.
+- Send json message to all players. Format: `[JSON_BROADCAST]theJSONmessage`\
+You can create the json message using [this generator](https://minecraft.tools/en/json_text.php?json=<font%20color%3D"%23ffaa00"><strong>MAKE%20YOUR%20JSON%20MESSAGE%20HERE!<%2Fstrong><%2Ffont><br%20%2F><span%20style%3D"color%3A%23FFFF55"><strong>BY%20ALONSOALIAGA<%2Fstrong><%2Fspan>).\
+**Example:** `[JSON_BROADCAST]{"text":"Made by AlonsoAliaga!","bold":true,"color":"dark_purple"}`
 ### [JSON_WORLD_BROADCAST]
-- Broadcast json for all players in player world. (Requires ProtocolLib)\
-Create your messages [on this site](https://alonsoaliaga.com/json-generator) and paste it after modifier `[JSON]`\
-⚠️ Make sure you use `'single quotation marks'` instead of `"quotation marks"`, otherwise you'll get errors.
+- Send json message to all players in player's world. Format: `[JSON_WORLD_BROADCAST]theJSONmessage`\
+You can create the json message using [this generator](https://minecraft.tools/en/json_text.php?json=<font%20color%3D"%23ffaa00"><strong>MAKE%20YOUR%20JSON%20MESSAGE%20HERE!<%2Fstrong><%2Ffont><br%20%2F><span%20style%3D"color%3A%23FFFF55"><strong>BY%20ALONSOALIAGA<%2Fstrong><%2Fspan>).\
+**Example:** `[JSON_WORLD_BROADCAST]{"text":"Made by AlonsoAliaga!","bold":true,"color":"dark_purple"}`
+### [BUNGEE_PLAYER_CHAT]
+- Make player chat in bungeecord level. Format: `[BUNGEE_PLAYER_CHAT]message`\
+:warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
+**Example:** `[BUNGEE_PLAYER_CHAT]&6This is a message in bungee!`
+### [BUNGEE_PLAYER_COMMAND]
+- Make player execute a command in bungeecord level. Format: `[BUNGEE_PLAYER_COMMAND]command`\
+Useful if you want player to execute a command not available in spigot, but in bungeecord.\
+:warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
+**Example:** `[BUNGEE_PLAYER_COMMAND]glist`
+### [BUNGEE_CONSOLE]
+- Execute a command in bungeecord server. Format: `[BUNGEE_CONSOLE]command`\
+:warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
+**Example:** `[BUNGEE_CONSOLE]alert This is a console command from spigot!`
+### [CLOSE_INVENTORY]
+- Makes player close current inventory. Format: `[CLOSE_INVENTORY]`\
+**Example:** `[CLOSE_INVENTORY]`
+### [LEAVE_VEHICLE]
+- Makes player leave current vehicle. Format: `[LEAVE_VEHICLE]`\
+**Example:** `[LEAVE_VEHICLE]`
 ### [BOOK]
-- Opens the specified book for the player. (1.8 - 1.13 requires ProtocolLib, 1.14+ no) **[NBTAPI](https://alonsoaliaga.com/NBTAPI) IS MANDATORY/REQUIRED!**\
-Create your custom books [on this site](https://alonsoaliaga.com/create-books), generate the book command and paste the command (FOR YOUR SERVER VERSION) inside a .txt file in /books/ folder. You must use the name of the file in the modifier.\
-**Example:** `"[BOOK]defaultbook"` (by default)
+- Opens a book for the player. Format: `[BOOK]nameofthebook.txt`\
+You need to create the book using [this generator](https://minecraft.tools/en/book.php) and follow steps below.\
+1) Create the book as you want.
+2) Click the `GENERATE THE COMMAND` button.
+3) Copy the command for the versionn of your server.
+4) Paste the content in a .txt file and place it inside the /books/ folder.
+5) Reload the configuration. (Restart recommended)
+6) Use the name of the file in the format.
+
+:warning: Requires NBTAPI in all versions and ProtocolLib for 1.8.8 - 1.13.x :warning:\
+**Example:** `[BOOK]defaultbook.txt`
 
 # Connection modifiers 💎
 These modifiers goes AT THEE BEGINNING of the command line.\
@@ -94,3 +143,6 @@ Example: `[CONNECTION-MODIFIER][COMMAND-MODIFIER]command`
 - By default, if specified [NORMAL] or not specified it will run every time the player joins.
 
 ## ⚠️ Make sure you test your commands BEFORE using it with players.
+
+# ⚠️ [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee/releases) can be downloaded only on Github. ⚠️
+# 📛 (Not available on SpigotMC.org, at least for now) 📛
