@@ -144,5 +144,4 @@ Example: `[CONNECTION-MODIFIER][COMMAND-MODIFIER]command`
 
 ## ⚠️ Make sure you test your commands BEFORE using it with players.
 
-# ⚠️ [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee/releases) can be downloaded only on Github. ⚠️
-# 📛 (Not available on SpigotMC.org, at least for now) 📛
+### ⚠️ [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee/releases) can be downloaded only on Github. ⚠️ 📛 (Not available on SpigotMC.org, at least for now) 📛
