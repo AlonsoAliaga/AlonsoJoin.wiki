@@ -19,8 +19,8 @@ Actions for AlonsoJoin allow certain placeholders:
 - Replaced with player location (Z axis, double)
 
 It also allows you to use different modifiers for performing the commands:\
-The modifier goes at the beginning of the command like:
-### `[MODIFIER]thecommand`
+The modifiers go in the following order:
+### `[VANISH-MODIFIER][CONNECTION-MODIFIER][COMMAND-MODIFIER]command`
 
 # Command modifiers 💎
 Available modifiers are:
@@ -39,7 +39,15 @@ Not recommended to use slash, use [PLAYER] instead.
 - Broadcast message for all online players.
 ### [MESSAGE_WORLD_BROADCAST]
 - Broadcast message for all players in player world.
-
+### [CENTERED_MESSAGE] (🔰 Added in 0.2-BETA)
+- Send centered message directly to the player.\
+(Only plain text, cannot be combined with other modifiers)
+### [CENTERED_MESSAGE_BROADCAST] (🔰 Added in 0.2-BETA)
+- Broadcast centered message for all online players.\
+(Only plain text, cannot be combined with other modifiers)
+### [CENTERED_MESSAGE_WORLD_BROADCAST] (🔰 Added in 0.2-BETA)
+- Broadcast centered message for all players in player world.\
+(Only plain text, cannot be combined with other modifiers)
 ### [SOUND]
 - Send sound to the player. Format: `[SOUND]THE_SOUND,volume,pitch`\
 You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
@@ -113,12 +121,51 @@ Useful if you want player to execute a command not available in spigot, but in b
 - Execute a command in bungeecord server. Format: `[BUNGEE_CONSOLE]command`\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
 **Example:** `[BUNGEE_CONSOLE]alert This is a console command from spigot!`
+### [BUNGEE_CONNECT] (🔰 Added in 0.2-BETA)
+- Send a player to other server. Format: `[BUNGEE_CONNECT]server`\
+:warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
+**Example:** `[BUNGEE_CONNECT]skywars-1`
+### [BUNGEE_BROADCAST] (🔰 Added in 0.2-BETA)
+- Broadcasts a message (and sound) to all players in specific servers/worlds. Available options:\
+`once` (true/false), this will make the action execute only once until player leaves the network.\
+`servers`, servers and words (in parenthesis) for the message to be sent.\
+`sound`, this will play the first sound available for the players.\
+Format: `[BUNGEE_CONNECT]server`\
+:warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
+**Example:** `[BUNGEE_BROADCAST]once=true<SEPARATOR>servers=all(world,spawn)<SEPARATOR>sound=ENTITY_PLAYER_LEVELUP|LEVEL_UP,100,1<SEPARATOR>&4%vault_prefix%&{PLAYER}&4 joined the network!`
+### [BUNGEE_KICK] (🔰 Added in 0.2-BETA)
+- Kicks a player from bungeecord. Format: `[BUNGEE_KICK]&cYou have been kicked!`\
+:warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
+**Example:** `[BUNGEE_CONNECT]skywars-1`
 ### [CLOSE_INVENTORY]
 - Makes player close current inventory. Format: `[CLOSE_INVENTORY]`\
 **Example:** `[CLOSE_INVENTORY]`
 ### [LEAVE_VEHICLE]
 - Makes player leave current vehicle. Format: `[LEAVE_VEHICLE]`\
 **Example:** `[LEAVE_VEHICLE]`
+### [AVATAR_MESSAGE] (🔰 Added in 0.2-BETA)
+- Receives a message with skin avatar image. Format: `[AVATAR_MESSAGE]identifier`\
+**Example:** `[AVATAR_MESSAGE]default`
+### [AVATAR_MESSAGE_BROADCAST] (🔰 Added in 0.2-BETA)
+- Broadcast a message with skin avatar image. Format: `[AVATAR_MESSAGE_BROADCAST]identifier`\
+`ignore-player`, if set to true it will ignore the original player. (Won't receive the message)\
+**Example:** `[AVATAR_MESSAGE_BROADCAST]default|ignore-player=true`
+### [AVATAR_MESSAGE_WORLD_BROADCAST] (🔰 Added in 0.2-BETA)
+- Broadcast a message to world players with skin avatar image. Format: `[AVATAR_MESSAGE_WORLD_BROADCAST]identifier`\
+`ignore-player`, if set to true it will ignore the original player. (Won't receive the message)\
+**Example:** `[AVATAR_MESSAGE_WORLD_BROADCAST]default|ignore-player=true`
+### [MINI_MESSAGE] (🔰 Added in 0.2-BETA)
+- Sends a message to the player using MiniMessage format. Format: `[MINI_MESSAGE]message`\
+:warning: Generate messages with MiniMessage format [using this link](https://alonsoaliaga.com/adventure-viewer)!\
+**Example:** `[MINI_MESSAGE]<rainbow>Welcome to the server <papi:player_name>!`
+### [MINI_MESSAGE_BROADCAST] (🔰 Added in 0.2-BETA)
+- Broadcast message to all players using MiniMessage format. Format: `[MINI_MESSAGE_BROADCAST]message`\
+:warning: Generate messages with MiniMessage format [using this link](https://alonsoaliaga.com/adventure-viewer)!\
+**Example:** `[MINI_MESSAGE_BROADCAST]<rainbow><papi:player_name> joined the server!!`
+### [MINI_MESSAGE_WORLD_BROADCAST] (🔰 Added in 0.2-BETA)
+- Broadcast message to all players in player world using MiniMessage format. Format: `[MINI_MESSAGE_WORLD_BROADCAST]message`\
+:warning: Generate messages with MiniMessage format [using this link](https://alonsoaliaga.com/adventure-viewer)!\
+**Example:** `[MINI_MESSAGE_WORLD_BROADCAST]<rainbow><papi:player_name> joined the world!`
 ### [BOOK]
 - Opens a book for the player. Format: `[BOOK]nameofthebook.txt`\
 You need to create the book using [this generator](https://minecraft.tools/en/book.php) and follow steps below.\
@@ -133,14 +180,23 @@ You need to create the book using [this generator](https://minecraft.tools/en/bo
 **Example:** `[BOOK]defaultbook.txt`
 
 # Connection modifiers 💎
-These modifiers goes AT THEE BEGINNING of the command line.\
-Example: `[CONNECTION-MODIFIER][COMMAND-MODIFIER]command`
+These modifiers go seeond in the command line.
 ### [FIRST_JOIN]
 - Only run the "command" if player has joined the server for the first time (spigot based).
 ### [KNOWN_PLAYER]
 - Only run the "commmand" if player is NOT NEW in the server (spigot based).
 ### [NORMAL]
 - By default, if specified [NORMAL] or not specified it will run every time the player joins.
+
+# Vanish modifiers 💎 (🔰 Added in 0.2-BETA)
+These modifiers go third in the command line.\
+By default, if not specified it will use [NOT_IN_VANISH].
+### [ALWAYS]
+- It will always run the command. Ignores if player is in vanish or not.
+### [ONLY_VANISH]
+- Only run the "commmand" if player is on vanish when joined.
+### [NOT_IN_VANISH]
+- Only run the "commmand" if player is not on vanish when joined. (By default)
 
 ## ⚠️ Make sure you test your commands BEFORE using it with players.
 
