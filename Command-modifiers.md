@@ -130,13 +130,13 @@ Useful if you want player to execute a command not available in spigot, but in b
 `once` (true/false), this will make the action execute only once until player leaves the network.\
 `servers`, servers and words (in parenthesis) for the message to be sent.\
 `sound`, this will play the first sound available for the players.\
-Format: `[BUNGEE_CONNECT]server`\
+Format: `[BUNGEE_BROADCAST]options<SEPARATOR>othersoptions<SEPARATOR>message`\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
 **Example:** `[BUNGEE_BROADCAST]once=true<SEPARATOR>servers=all(world,spawn)<SEPARATOR>sound=ENTITY_PLAYER_LEVELUP|LEVEL_UP,100,1<SEPARATOR>&4%vault_prefix%&{PLAYER}&4 joined the network!`
 ### [BUNGEE_KICK] (🔰 Added in 0.2-BETA)
-- Kicks a player from bungeecord. Format: `[BUNGEE_KICK]&cYou have been kicked!`\
+- Kicks a player from bungeecord. Format: `[BUNGEE_KICK]kick-reason`\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
-**Example:** `[BUNGEE_CONNECT]skywars-1`
+**Example:** `[BUNGEE_KICK]&cYou have been kicked`
 ### [CLOSE_INVENTORY]
 - Makes player close current inventory. Format: `[CLOSE_INVENTORY]`\
 **Example:** `[CLOSE_INVENTORY]`
