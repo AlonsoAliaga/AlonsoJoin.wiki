@@ -1,4 +1,8 @@
 
+> [!WARNING]
+> **Since v0.3-BETA the plugin [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) is no longer required when using PaperMC!**\
+> ⚠️ **The version 0.2-BETA requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) installed.** ⚠️
+
 > [!IMPORTANT]
 > Test our new format generator powered by Gemini using AI 💡\
 > ➡️➡️➡️ [https://alonsoaliaga.com/AlonsoJoin-Generator](https://alonsoaliaga.com/AlonsoJoin-Generator) ⬅️⬅️⬅️\
