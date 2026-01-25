@@ -10,8 +10,7 @@
 > 
 > _⚠️ Make sure you test the result in your test server. Don't add it to your server without testing._
 
-# Create new format
-
+# Creating a new format 🆕
 To create new format simply follow comments.
 ```yaml
 #You can create as many formats as you want. Keep in mind they must be ordered in order to work correctly.
