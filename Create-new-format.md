@@ -124,4 +124,38 @@ Formats: #This is the main section. Don't change.
       Quit:
       - "[FIRST_JOIN][MESSAGE_BROADCAST]&6{PLAYER} left the server after his first time on the server!"
 ```
-⚠️ Once modified, run `/alonsojoin reload` to load new formats.
+
+# Reload configuration 🔃
+After modifying the format as your wish, run `/alonsochat reload` to reload all formats.
+
+# Test your format 👑
+Since OP players have all permissions (same with ranks with * permission), you can test the\
+format by moving it (temporarily) above all other formats so you can test it as operator.\
+You can also give yourself the permission for specific format and remove all permission.
+
+Additionally you can test a specific format using `/alonsochat testformat <format-identifier>`
+
+# Special tags 🎴
+> [!IMPORTANT]
+> The following flags are only available for PaperMC, not Spigot.\
+> And only for parts that does not contain `{MESSAGE}` placeholder.
+
+## Head tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
+This tag will display a head with texture.
+> [!NOTE]
+> **Format:** `<tag:head:[identifier][:overlay]>`
+
+`[identifier]` is the target player name. Can be replaced with {PLAYER} for sender name. (Supports name|uuid|texture)\
+`[overlay]` is whether or not the head layer should be displayed. (The top skin from head part)
+
+> **Example:** `<tag:head:{PLAYER}>` or `<tag:head:AlonsoAliaga:true>`
+
+## Sprite tag (Since PaperMC 1.21.9 / Adventure v4.25.0 🔰)
+> [!NOTE]
+> **Format:** `<tag:[atlas]:[sprite]>`
+
+`[atlas]` is the atlas to use, e.g. minecraft:blocks.\
+`[sprite]` is the sprite to use, e.g. item/emerald.\
+<sup>_Extracted from Adventure documentation._</sup>
+
+> **Example:** `<tag:sprite:blocks:block/stone>` or `<tag:sprite:blocks:item/emerald>`
